@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Kiki Maulana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full bg-white/70 dark:bg-gray-800/70 backdrop-blur-lg shadow z-50">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <h1 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Kiki Maulana</h1>
+        <div class="hidden md:flex space-x-6 font-medium">
+          <a href="#home" class="hover:text-indigo-500 dark:hover:text-indigo-300">Home</a>
+          <a href="#tentang" class="hover:text-indigo-500 dark:hover:text-indigo-300">Tentang</a>
+          <a href="#projek" class="hover:text-indigo-500 dark:hover:text-indigo-300">Projek</a>
+          <a href="#kontak" class="hover:text-indigo-500 dark:hover:text-indigo-300">Kontak</a>
+        </div>
+        <div class="flex items-center space-x-4">
+          <!-- Dark Mode Button -->
+          <button id="dark-toggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700">🌙</button>
+          <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+        </div>
+      </nav>
+      <!-- Mobile Menu -->
+      <div id="menu" class="hidden md:hidden bg-white dark:bg-gray-800 border-t dark:border-gray-700">
+        <a href="#home" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700">Home</a>
+        <a href="#tentang" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700">Tentang</a>
+        <a href="#projek" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700">Projek</a>
+        <a href="#kontak" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700">Kontak</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white text-center px-6">
+      <img src="f.jpg" alt="Foto Profil" class="w-40 h-40 rounded-full border-4 border-white shadow-lg mb-4" />
+      <h2 class="text-3xl sm:text-5xl font-extrabold mb-2">Halo, Saya Kiki Maulana</h2>
+      <p class="text-lg sm:text-xl max-w-xl">Teknik Komputer & Jaringan | Data Analyst Entry Level</p>
+      <a href="#projek" class="mt-6 px-6 py-3 bg-white text-indigo-600 rounded-full font-semibold shadow hover:scale-105 transition">Lihat Projek Saya</a>
+    </section>
+
+    <!-- Ucapan Terima Kasih -->
+    <section class="py-16 px-6 bg-gray-100 dark:bg-gray-800 text-center">
+      <h3 class="text-2xl font-semibold mb-4">Ucapan Terima Kasih</h3>
+      <p class="max-w-2xl mx-auto leading-relaxed">Terima kasih saya ucapkan kepada guru dan instruktur saya yang telah membimbing, memberikan ilmu, dan mengarahkan saya hingga bisa menyelesaikan berbagai projek ini.</p>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="tentang" class="py-16 px-6 max-w-5xl mx-auto">
+      <h3 class="text-3xl font-bold text-indigo-600 dark:text-indigo-400 mb-6 text-center">Tentang Saya</h3>
+      <p class="leading-relaxed text-justify">
+        Saya Kiki Maulana, lulusan SMK jurusan Teknik Komputer dan Jaringan.Memiliki ketertarikan pada analisis data, Microsoft Excel, dan pengelolaan data warehouse. Berorientasi pada ketelitian dan mampu bekerja dalam tim maupun mandiri.
+      </p>
+    </section>
+
+    <!-- Projek -->
+    <section id="projek" class="py-16 px-6 bg-gray-50 dark:bg-gray-900">
+      <h3 class="text-3xl font-bold text-indigo-600 dark:text-indigo-400 mb-10 text-center">Projek Saya</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <!-- Card Projek -->
+        <div class="bg-white dark:bg-gray-800 rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+          <video controls class="w-full h-48 object-cover">
+            <source src="Mencari profit.mp4" type="video/mp4" />
+          </video>
+          <div class="p-4">
+            <h4 class="font-semibold text-lg">Analisis Data dengan Excel</h4>
+            <p class="text-sm mt-2 text-gray-600 dark:text-gray-300">Membuat laporan interaktif menggunakan PivotTable.</p>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+          <video controls class="w-full h-48 object-cover">
+            <source src="Tabel Dinamis.mp4" type="video/mp4" />
+          </video>
+          <div class="p-4">
+            <h4 class="font-semibold text-lg">Manajemen Sparepart</h4>
+            <p class="text-sm mt-2 text-gray-600 dark:text-gray-300">Mengelola stok sparepart warehouse dengan Excel.</p>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+          <video controls class="w-full h-48 object-cover">
+            <source src="IF Conditional Formating.mp4" type="video/mp4" />
+          </video>
+          <div class="p-4">
+            <h4 class="font-semibold text-lg">Visualisasi Data</h4>
+            <p class="text-sm mt-2 text-gray-600 dark:text-gray-300">Melakukan Conditional Formating.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-16 px-6 text-center bg-indigo-600 dark:bg-indigo-700 text-white">
+      <h3 class="text-3xl font-bold mb-6">Hubungi Saya</h3>
+      <p class="mb-6">Saya terbuka untuk diskusi, kolaborasi, atau peluang kerja.</p>
+      <div class="space-y-4">
+        <a href="mailto:kikimna207@gmail.com" class="block hover:underline">📧 kikimna207@gmail.com</a>
+        <a href="https://www.linkedin.com/in/kikimaulana/" class="block hover:underline">🔗 LinkedIn</a>
+        <a href="https://github.com/username" class="block hover:underline">💻 GitHub</a>
+        <a href="https://wa.me/6281513594715" class="block hover:underline">📱 WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-500 text-sm bg-gray-100 dark:bg-gray-800 dark:text-gray-400">Copyright Kiki Maulana | 2025</footer>
+
+    <!-- Script -->
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+      const darkToggle = document.getElementById("dark-toggle");
+      const html = document.documentElement;
+
+      // Toggle Menu Mobile
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+
+      // Toggle Dark Mode
+      darkToggle.addEventListener("click", () => {
+        html.classList.toggle("dark");
+        if (html.classList.contains("dark")) {
+          darkToggle.textContent = "☀️";
+          localStorage.setItem("theme", "dark");
+        } else {
+          darkToggle.textContent = "🌙";
+          localStorage.setItem("theme", "light");
+        }
+      });
+
+      // Simpan preferensi theme
+      if (localStorage.getItem("theme") === "dark") {
+        html.classList.add("dark");
+        darkToggle.textContent = "☀️";
+      }
+    </script>
+  </body>
+</html>
